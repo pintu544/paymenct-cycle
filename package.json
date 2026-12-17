@@ -7,7 +7,7 @@
 	"scripts": {
 		"dev": "nodemon -r dotenv/config --experimental-json-modules index.js"
 	},
-	"keywords": ["backend","pintu544"],
+	"keywords": ["backend"],
 	"author": "",
 	"license": "ISC",
 	"devDependencies": {
